@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Real Street Swahili | Learn With a Native Speaker</title>
+  <style>
+    :root {
+      --bg-dark: #071e3d;
+      --bg-mid: #0f3563;
+      --card: #123e73;
+      --gold: #f4b942;
+      --gold-hover: #ffd06b;
+      --text: #f8fafc;
+      --muted: #cbd5e1;
+      --border: rgba(244, 185, 66, 0.25);
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+      background: linear-gradient(180deg, var(--bg-dark) 0%, var(--bg-mid) 100%);
+      color: var(--text);
+      line-height: 1.6;
+    }
+
+    .wrap {
+      max-width: 920px;
+      margin: 0 auto;
+      padding: 0 20px;
+    }
+
+    header {
+      padding: 56px 0 44px;
+      text-align: center;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .badge {
+      display: inline-block;
+      padding: 6px 14px;
+      border-radius: 999px;
+      background: rgba(244, 185, 66, 0.14);
+      border: 1px solid var(--border);
+      color: var(--gold);
+      font-size: 0.85rem;
+      font-weight: 600;
+      margin-bottom: 16px;
+    }
+
+    h1 {
+      margin: 0 0 14px;
+      font-size: clamp(2rem, 5vw, 3rem);
+      line-height: 1.15;
+      color: #ffffff;
+    }
+
+    h1 span {
+      color: var(--gold);
+    }
+
+    .hero-copy {
+      max-width: 640px;
+      margin: 0 auto 28px;
+      color: var(--muted);
+      font-size: 1.05rem;
+    }
+
+    .btn {
+      display: inline-block;
+      text-decoration: none;
+      font-weight: 700;
+      border-radius: 10px;
+      padding: 13px 22px;
+      transition: transform 0.15s ease, background 0.15s ease;
+    }
+
+    .btn-gold {
+      background: var(--gold);
+      color: var(--bg-dark);
+    }
+
+    .btn-gold:hover {
+      background: var(--gold-hover);
+      transform: translateY(-1px);
+    }
+
+    .btn-outline {
+      border: 1px solid var(--gold);
+      color: var(--gold);
+      background: transparent;
+      margin-left: 10px;
+    }
+
+    section {
+      padding: 44px 0;
+    }
+
+    h2 {
+      margin: 0 0 12px;
+      font-size: 1.55rem;
+      color: var(--gold);
+    }
+
+    .sub {
+      color: var(--muted);
+      margin: 0 0 24px;
+    }
+
+    .about-box {
+      background: rgba(18, 62, 115, 0.65);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 24px;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 18px;
+    }
+
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 22px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    .price {
+      font-size: 1.6rem;
+      font-weight: 800;
+      color: var(--gold);
+      margin: 8px 0 10px;
+    }
+
+    .card h3 {
+      margin: 0;
+      font-size: 1.2rem;
+    }
+
+    .card ul {
+      padding-left: 18px;
+      margin: 0 0 20px;
+      color: var(--muted);
+    }
+
+    .card li {
+      margin-bottom: 8px;
+    }
+
+    .card .btn {
+      text-align: center;
+      width: 100%;
+    }
+
+    footer {
+      text-align: center;
+      padding: 32px 20px 48px;
+      color: var(--muted);
+      font-size: 0.9rem;
+      border-top: 1px solid var(--border);
+    }
+
+    @media (max-width: 560px) {
+      .btn-outline {
+        margin-left: 0;
+        margin-top: 10px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap">
+      <div class="badge">Dar es Salaam &amp; Zanzibar Vibe • 1-on-1 Sessions</div>
+      <h1>Speak Real <span>Street Swahili</span> — Not Textbook Rules</h1>
+      <p class="hero-copy">
+        Informal conversation, coastal slang, market phrases, and real cultural context with a native Tanzanian speaker. Built for travelers, expats, and curious learners.
+      </p>
+      <div>
+        <a class="btn btn-gold" href="https://wa.me/255752413232?text=Hi!%20I%20want%20to%20book%20a%20trial%20Swahili%20session." target="_blank" rel="noopener">
+          Book Trial on WhatsApp
+        </a>
+        <a class="btn btn-outline" href="#packages">See Packages</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section>
+      <div class="wrap">
+        <div class="about-box">
+          <h2>Why Learn With Me?</h2>
+          <p style="margin: 0; color: var(--muted);">
+            Most apps teach stiff sentences nobody uses in Kariakoo, Stone Town, or at a local dinner table. In our sessions, you learn how people actually greet, joke, bargain, order food, and connect—at your pace, over Zoom or Google Meet.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section id="packages">
+      <div class="wrap">
+        <h2>Lesson Packages</h2>
+        <p class="sub">Flexible times across US, UK, and EU time zones. Pay via agreed international link after confirming your slot.</p>
+
+        <div class="grid">
+          <div class="card">
+            <div>
+              <h3>Trial Chat</h3>
+              <div class="price">$12</div>
+              <ul>
+                <li>1 × 30-minute live call</li>
+                <li>Everyday greetings &amp; pronunciation check</li>
+                <li>Custom starter cheat sheet</li>
+              </ul>
+            </div>
+            <a class="btn btn-gold" href="https://wa.me/255752413232?text=Hi!%20Interested%20in%20the%20Trial%20Chat%20(%2412)." target="_blank" rel="noopener">
+              Start Trial
+            </a>
+          </div>
+
+          <div class="card">
+            <div>
+              <h3>Street &amp; Culture Pack</h3>
+              <div class="price">$49</div>
+              <ul>
+                <li>4 × 45-minute sessions</li>
+                <li>Slang, humor, texting &amp; listening drills</li>
+                <li>Voice-note feedback between classes</li>
+              </ul>
+            </div>
+            <a class="btn btn-gold" href="https://wa.me/255752413232?text=Hi!%20Interested%20in%20the%20Street%20%26%20Culture%20Pack%20(%2449)." target="_blank" rel="noopener">
+              Book Pack
+            </a>
+          </div>
+
+          <div class="card">
+            <div>
+              <h3>Travel &amp; Food Swahili</h3>
+              <div class="price">$79</div>
+              <ul>
+                <li>6 × 45-minute practical sessions</li>
+                <li>Restaurants, markets, boda/taxi &amp; Zanzibar tips</li>
+                <li>Roleplay scenarios before your trip</li>
+              </ul>
+            </div>
+            <a class="btn btn-gold" href="https://wa.me/255752413232?text=Hi!%20Interested%20in%20the%20Travel%20%26%20Food%20Pack%20(%2479)." target="_blank" rel="noopener">
+              Reserve Spot
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      Real Street Swahili • Message directly on WhatsApp to schedule your first session.
+    </div>
+  </footer>
+</body>
+</html>
